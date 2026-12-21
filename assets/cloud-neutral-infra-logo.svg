@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <rect width="1024" height="1024" fill="#FFFFFF"/>
+  <g transform="translate(0,-30)">
+    <!-- Matching coral funnel with subtle gear/cloud-node top bar -->
+    <rect x="436" y="162" width="152" height="14" rx="7" fill="#1E2651"/>
+    <circle cx="436" cy="169" r="14" fill="#1E2651"/>
+    <circle cx="588" cy="169" r="14" fill="#1E2651"/>
+    <rect x="470" y="138" width="84" height="62" rx="10" fill="#E85B48"/>
+
+    <!-- Upper bridge cabin -->
+    <path d="M412 214 H612 Q620 214 622 222 L630 264 H662 Q676 264 676 278 V352 L512 292 L348 352 V278 Q348 264 362 264 H394 L402 222 Q404 214 412 214 Z" fill="#1E2651"/>
+    <!-- 3 infra status windows (left/right coral-accented nodes, center white) -->
+    <rect x="430" y="236" width="32" height="30" rx="5" fill="#E85B48"/>
+    <rect x="496" y="236" width="32" height="30" rx="5" fill="#FFFFFF"/>
+    <rect x="562" y="236" width="32" height="30" rx="5" fill="#E85B48"/>
+
+    <!-- Main symmetric ship bow with 3-tier Cloud-Neutral stack lines (IaC / K3s / Observability) -->
+    <defs>
+      <clipPath id="bow-clip-infra">
+        <path d="M512 316 L734 396 Q746 400 740 412 L646 566 Q642 574 630 574 H394 Q382 574 378 566 L284 412 Q278 400 290 396 Z"/>
+      </clipPath>
+    </defs>
+    <path d="M512 316 L734 396 Q746 400 740 412 L646 566 Q642 574 630 574 H394 Q382 574 378 566 L284 412 Q278 400 290 396 Z" fill="#1E2651"/>
+    <g clip-path="url(#bow-clip-infra)">
+      <!-- Stacked infrastructure bars -->
+      <rect x="356" y="408" width="312" height="22" rx="11" fill="#FFFFFF"/>
+      <rect x="384" y="454" width="256" height="22" rx="11" fill="#FFFFFF"/>
+      <rect x="412" y="500" width="200" height="22" rx="11" fill="#E85B48"/>
+      <!-- Vertical center backbone line -->
+      <rect x="502" y="316" width="20" height="258" fill="#FFFFFF"/>
+    </g>
+    <!-- Small hub nodes on centerline -->
+    <circle cx="512" cy="419" r="14" fill="#E85B48" stroke="#FFFFFF" stroke-width="6"/>
+    <circle cx="512" cy="465" r="14" fill="#1E2651" stroke="#FFFFFF" stroke-width="6"/>
+    <circle cx="512" cy="511" r="14" fill="#FFFFFF" stroke="#E85B48" stroke-width="6"/>
+
+    <!-- Coral drydock bollards & crossbar -->
+    <rect x="234" y="514" width="76" height="36" rx="10" fill="#E85B48"/>
+    <rect x="248" y="544" width="48" height="148" rx="4" fill="#E85B48"/>
+    <rect x="714" y="514" width="76" height="36" rx="10" fill="#E85B48"/>
+    <rect x="728" y="544" width="48" height="148" rx="4" fill="#E85B48"/>
+    <rect x="218" y="592" width="588" height="40" rx="4" fill="#E85B48"/>
+
+    <!-- Bold navy wave -->
+    <path d="M316 668 Q365 642 414 668 T512 668 T610 668 T708 668" fill="none" stroke="#1E2651" stroke-width="32" stroke-linecap="round"/>
+  </g>
+
+  <!-- Series Wordmark + Slate-Navy INFRA Pill Badge -->
+  <text x="512" y="794" text-anchor="middle" font-family="Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="140" font-weight="800" letter-spacing="-3" fill="#1E2651">Shipyard</text>
+  <rect x="348" y="860" width="328" height="62" rx="31" fill="#334155"/>
+  <circle cx="386" cy="891" r="9" fill="#E85B48"/>
+  <circle cx="638" cy="891" r="9" fill="#E85B48"/>
+  <text x="512" y="903" text-anchor="middle" font-family="Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="36" font-weight="800" letter-spacing="12" fill="#FFFFFF">INFRA</text>
+</svg>

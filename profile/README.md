@@ -2,26 +2,30 @@
   <img src="../assets/open-platform-poster.png" alt="Open-Platform poster" width="100%" />
 </p>
 
-<h1 align="center">ai-workspace-infra</h1>
+<p align="center">
+  <img src="../assets/cloud-neutral-infra-logo.svg" alt="Shipyard Infra Logo" width="140" />
+</p>
+
+<h1 align="center">Cloud-Neutral Infra (cloud-neutral-infra)</h1>
 <p align="center"><strong>下一代云原生基础设施与 AI 工作区底座 | Cloud-Native Infrastructure & AI Workspace Foundation</strong></p>
 
 <p align="center">
   <a href="https://console.svc.plus/products/open-platform"><img src="https://img.shields.io/badge/Open--Platform-SVC%2B-0B5C7A?style=for-the-badge" alt="Open-Platform" /></a>
-  <a href="https://github.com/ai-workspace-infra"><img src="https://img.shields.io/badge/GitHub-Organization-181717?style=for-the-badge&logo=github" alt="GitHub Organization" /></a>
-  <a href="https://github.com/ai-workspace-infra?tab=repositories"><img src="https://img.shields.io/badge/Public%20Repos-11-2F855A?style=for-the-badge" alt="Public Repositories" /></a>
-  <a href="https://github.com/ai-workspace-infra/.github"><img src="https://img.shields.io/badge/CI%2FCD-Immutable%20GitOps-blue?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI/CD" /></a>
-  <a href="https://github.com/ai-workspace-infra/.github"><img src="https://img.shields.io/badge/Zero--Trust-Vault%20OIDC-black?style=for-the-badge&logo=hashicorpvault&logoColor=white" alt="Vault OIDC" /></a>
+  <a href="https://github.com/cloud-neutral-infra"><img src="https://img.shields.io/badge/GitHub-Organization-181717?style=for-the-badge&logo=github" alt="GitHub Organization" /></a>
+  <a href="https://github.com/cloud-neutral-infra?tab=repositories"><img src="https://img.shields.io/badge/Public%20Repos-21-2F855A?style=for-the-badge" alt="Public Repositories" /></a>
+  <a href="https://github.com/cloud-neutral-infra/.github"><img src="https://img.shields.io/badge/CI%2FCD-Immutable%20GitOps-blue?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI/CD" /></a>
+  <a href="https://github.com/cloud-neutral-infra/.github"><img src="https://img.shields.io/badge/Zero--Trust-Vault%20OIDC-black?style=for-the-badge&logo=hashicorpvault&logoColor=white" alt="Vault OIDC" /></a>
 </p>
 
 <p align="center">
-  <strong>🇨🇳 简体中文</strong> ｜ <a href="https://github.com/ai-workspace-infra/.github/blob/main/profile/README_EN.md">🌐 English Version</a>
+  <strong>🇨🇳 简体中文</strong> ｜ <a href="https://github.com/cloud-neutral-infra/.github/blob/main/profile/README_EN.md">🌐 English Version</a>
 </p>
 
 ---
 
 ## 🇨🇳 组织概览
 
-`ai-workspace-infra` 是 AI Workspace Lab 的基础设施与平台工程组织。我们围绕多云、混合云与本地工作区场景，构建可复用、可观测、可审计、可持续演进的底层能力，让平台服务、开发协作与安全交付在同一套控制面里高效运行。
+`cloud-neutral-infra` 是 AI Workspace Lab 的基础设施与平台工程组织。我们围绕多云、混合云与本地工作区场景，构建可复用、可观测、可审计、可持续演进的底层能力，让平台服务、开发协作与安全交付在同一套控制面里高效运行。
 
 ### 我们的使命与交付准则
 
@@ -33,7 +37,7 @@
 ### 常用访问入口
 
 - **平台服务主页**: [Open-Platform](https://console.svc.plus/products/open-platform)
-- **组织主页**: [GitHub - ai-workspace-infra](https://github.com/ai-workspace-infra)
+- **组织主页**: [GitHub - ai-workspace-infra](https://github.com/cloud-neutral-infra)
 
 ---
 
@@ -94,17 +98,17 @@ flowchart LR
 
 | 仓库 (Repository) | 类型 / 定位 | 说明 / 功能特性 |
 | :--- | :--- | :--- |
-| [`gitops`](https://github.com/ai-workspace-infra/gitops) | `GitOps Engine` | 声明式环境编排与状态收敛中心（SIT / UAT / PROD 多环境隔离与 Compose 状态机） |
-| [`playbooks`](https://github.com/ai-workspace-infra/playbooks) | `Ansible Automation` | 基于 CMDB 动态资产的 Ansible 编排与主机状态机交付，杜绝硬编码 IP |
-| [`platform-ops-toolkit`](https://github.com/ai-workspace-infra/platform-ops-toolkit) | `AI Ops & CLI` | 基于 AI 驱动的迁移自动化与平台运维工具箱，加速跨云纳管与故障排查 |
-| [`iac_modules`](https://github.com/ai-workspace-infra/iac_modules) | `Terraform Modules` | 面向多云环境（GCP / AWS / Contabo / 自建）和混合基础设施的一体化 IaC 模块库 |
-| [`artifacts`](https://github.com/ai-workspace-infra/artifacts) | `Artifact Registry` | 不可变构建产物、GHCR 容器镜像分发与 Daily-Build 快照版本发布中枢 |
-| [`Infrastructure-MCP-Server`](https://github.com/ai-workspace-infra/Infrastructure-MCP-Server) | `AI Agent Control Plane` | 面向 AI Agent 基础设施调度的 Model Context Protocol (MCP) 标准控制面服务 |
-| [`.github`](https://github.com/ai-workspace-infra/.github) | `Workflow & Security` | 全局标准 CI/CD Reusable Workflows、OIDC + Vault 零信任身份鉴权基线 |
-| [`diagram-generator`](https://github.com/ai-workspace-infra/diagram-generator) | `Diagrams as Code` | 代码化架构拓扑与 CI/CD 交付全链路自动化可视化渲染引擎 |
-| [`docs`](https://github.com/ai-workspace-infra/docs) | `Architecture & Manifest` | 架构设计白皮书、交付清单 (`DELIVERY-MANIFEST.md`) 与运维标准规范 |
-| [`observability.svc.plus`](https://github.com/ai-workspace-infra/observability.svc.plus) | `Telemetry Foundation` | 覆盖 Metrics、Logs、Traces 的端到端全链路可观测性方案（Grafana / Loki / Vector） |
-| [`postgresql.svc.plus`](https://github.com/ai-workspace-infra/postgresql.svc.plus) | `Database & Vector` | 生产级高可用 PostgreSQL + pgvector 向量数据库，为 AI 应用提供坚实状态基座 |
+| [`gitops`](https://github.com/cloud-neutral-infra/gitops) | `GitOps Engine` | 声明式环境编排与状态收敛中心（SIT / UAT / PROD 多环境隔离与 Compose 状态机） |
+| [`playbooks`](https://github.com/cloud-neutral-infra/playbooks) | `Ansible Automation` | 基于 CMDB 动态资产的 Ansible 编排与主机状态机交付，杜绝硬编码 IP |
+| [`platform-ops-toolkit`](https://github.com/cloud-neutral-infra/platform-ops-toolkit) | `AI Ops & CLI` | 基于 AI 驱动的迁移自动化与平台运维工具箱，加速跨云纳管与故障排查 |
+| [`iac_modules`](https://github.com/cloud-neutral-infra/iac_modules) | `Terraform Modules` | 面向多云环境（GCP / AWS / Contabo / 自建）和混合基础设施的一体化 IaC 模块库 |
+| [`artifacts`](https://github.com/cloud-neutral-infra/artifacts) | `Artifact Registry` | 不可变构建产物、GHCR 容器镜像分发与 Daily-Build 快照版本发布中枢 |
+| [`Infrastructure-MCP-Server`](https://github.com/cloud-neutral-infra/Infrastructure-MCP-Server) | `AI Agent Control Plane` | 面向 AI Agent 基础设施调度的 Model Context Protocol (MCP) 标准控制面服务 |
+| [`.github`](https://github.com/cloud-neutral-infra/.github) | `Workflow & Security` | 全局标准 CI/CD Reusable Workflows、OIDC + Vault 零信任身份鉴权基线 |
+| [`diagram-generator`](https://github.com/cloud-neutral-infra/diagram-generator) | `Diagrams as Code` | 代码化架构拓扑与 CI/CD 交付全链路自动化可视化渲染引擎 |
+| [`docs`](https://github.com/cloud-neutral-infra/docs) | `Architecture & Manifest` | 架构设计白皮书、交付清单 (`DELIVERY-MANIFEST.md`) 与运维标准规范 |
+| [`observability.svc.plus`](https://github.com/cloud-neutral-infra/observability.svc.plus) | `Telemetry Foundation` | 覆盖 Metrics、Logs、Traces 的端到端全链路可观测性方案（Grafana / Loki / Vector） |
+| [`postgresql.svc.plus`](https://github.com/cloud-neutral-infra/postgresql.svc.plus) | `Database & Vector` | 生产级高可用 PostgreSQL + pgvector 向量数据库，为 AI 应用提供坚实状态基座 |
 
 ---
 

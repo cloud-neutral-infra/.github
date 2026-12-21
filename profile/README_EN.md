@@ -2,26 +2,30 @@
   <img src="../assets/open-platform-poster.png" alt="Open-Platform poster" width="100%" />
 </p>
 
-<h1 align="center">ai-workspace-infra</h1>
+<p align="center">
+  <img src="../assets/cloud-neutral-infra-logo.svg" alt="Shipyard Infra Logo" width="140" />
+</p>
+
+<h1 align="center">Cloud-Neutral Infra (cloud-neutral-infra)</h1>
 <p align="center"><strong>Next-Gen Cloud-Native Infrastructure & AI Workspace Foundation</strong></p>
 
 <p align="center">
   <a href="https://console.svc.plus/products/open-platform"><img src="https://img.shields.io/badge/Open--Platform-SVC%2B-0B5C7A?style=for-the-badge" alt="Open-Platform" /></a>
-  <a href="https://github.com/ai-workspace-infra"><img src="https://img.shields.io/badge/GitHub-Organization-181717?style=for-the-badge&logo=github" alt="GitHub Organization" /></a>
-  <a href="https://github.com/ai-workspace-infra?tab=repositories"><img src="https://img.shields.io/badge/Public%20Repos-11-2F855A?style=for-the-badge" alt="Public Repositories" /></a>
-  <a href="https://github.com/ai-workspace-infra/.github"><img src="https://img.shields.io/badge/CI%2FCD-Immutable%20GitOps-blue?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI/CD" /></a>
-  <a href="https://github.com/ai-workspace-infra/.github"><img src="https://img.shields.io/badge/Zero--Trust-Vault%20OIDC-black?style=for-the-badge&logo=hashicorpvault&logoColor=white" alt="Vault OIDC" /></a>
+  <a href="https://github.com/cloud-neutral-infra"><img src="https://img.shields.io/badge/GitHub-Organization-181717?style=for-the-badge&logo=github" alt="GitHub Organization" /></a>
+  <a href="https://github.com/cloud-neutral-infra?tab=repositories"><img src="https://img.shields.io/badge/Public%20Repos-21-2F855A?style=for-the-badge" alt="Public Repositories" /></a>
+  <a href="https://github.com/cloud-neutral-infra/.github"><img src="https://img.shields.io/badge/CI%2FCD-Immutable%20GitOps-blue?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI/CD" /></a>
+  <a href="https://github.com/cloud-neutral-infra/.github"><img src="https://img.shields.io/badge/Zero--Trust-Vault%20OIDC-black?style=for-the-badge&logo=hashicorpvault&logoColor=white" alt="Vault OIDC" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ai-workspace-infra/.github/blob/main/profile/README.md">🇨🇳 简体中文版</a> ｜ <strong>🌐 English Version</strong>
+  <a href="https://github.com/cloud-neutral-infra/.github/blob/main/profile/README.md">🇨🇳 简体中文版</a> ｜ <strong>🌐 English Version</strong>
 </p>
 
 ---
 
 ## 🌐 Organization Overview
 
-`ai-workspace-infra` is the infrastructure and platform engineering organization behind AI Workspace Lab. We build reusable, observable, auditable, and evolvable foundations for multi-cloud, hybrid-cloud, and local workspace scenarios, enabling unified control, seamless developer collaboration, and secure delivery.
+`cloud-neutral-infra` is the infrastructure and platform engineering organization behind AI Workspace Lab. We build reusable, observable, auditable, and evolvable foundations for multi-cloud, hybrid-cloud, and local workspace scenarios, enabling unified control, seamless developer collaboration, and secure delivery.
 
 ### Mission & Engineering Principles
 
@@ -33,7 +37,7 @@
 ### Quick Links
 
 - **Platform Homepage**: [Open-Platform](https://console.svc.plus/products/open-platform)
-- **Organization Page**: [GitHub - ai-workspace-infra](https://github.com/ai-workspace-infra)
+- **Organization Page**: [GitHub - ai-workspace-infra](https://github.com/cloud-neutral-infra)
 
 ---
 
@@ -94,17 +98,17 @@ flowchart LR
 
 | Repository | Role / Type | Description / Key Capabilities |
 | :--- | :--- | :--- |
-| [`gitops`](https://github.com/ai-workspace-infra/gitops) | `GitOps Engine` | Declarative environment orchestration and multi-env convergence (SIT / UAT / PROD) |
-| [`playbooks`](https://github.com/ai-workspace-infra/playbooks) | `Ansible Automation` | CMDB dynamic asset-driven Ansible orchestration and host state machine delivery |
-| [`platform-ops-toolkit`](https://github.com/ai-workspace-infra/platform-ops-toolkit) | `AI Ops & CLI` | AI-powered migration automation and platform operations CLI toolkit |
-| [`iac_modules`](https://github.com/ai-workspace-infra/iac_modules) | `Terraform Modules` | Unified IaC Terraform module library for multi-cloud (GCP / AWS / Contabo / Bare-Metal) |
-| [`artifacts`](https://github.com/ai-workspace-infra/artifacts) | `Artifact Registry` | Immutable release artifacts, GHCR container image distribution, and Daily-Build registry |
-| [`Infrastructure-MCP-Server`](https://github.com/ai-workspace-infra/Infrastructure-MCP-Server) | `AI Agent Control Plane` | Standard Model Context Protocol (MCP) infrastructure server for AI Agent scheduling |
-| [`.github`](https://github.com/ai-workspace-infra/.github) | `Workflow & Security` | Global reusable CI/CD workflows and OIDC + Vault zero-trust security baseline |
-| [`diagram-generator`](https://github.com/ai-workspace-infra/diagram-generator) | `Diagrams as Code` | Automated diagram rendering engine for topology and CI/CD delivery pipelines |
-| [`docs`](https://github.com/ai-workspace-infra/docs) | `Architecture & Manifest` | Architecture whitepapers, delivery manifests (`DELIVERY-MANIFEST.md`), and SOPs |
-| [`observability.svc.plus`](https://github.com/ai-workspace-infra/observability.svc.plus) | `Telemetry Foundation` | End-to-end full-stack observability (Metrics, Logs, Traces via Grafana / Loki / Vector) |
-| [`postgresql.svc.plus`](https://github.com/ai-workspace-infra/postgresql.svc.plus) | `Database & Vector` | Production-ready HA PostgreSQL + pgvector vector database for AI workloads |
+| [`gitops`](https://github.com/cloud-neutral-infra/gitops) | `GitOps Engine` | Declarative environment orchestration and multi-env convergence (SIT / UAT / PROD) |
+| [`playbooks`](https://github.com/cloud-neutral-infra/playbooks) | `Ansible Automation` | CMDB dynamic asset-driven Ansible orchestration and host state machine delivery |
+| [`platform-ops-toolkit`](https://github.com/cloud-neutral-infra/platform-ops-toolkit) | `AI Ops & CLI` | AI-powered migration automation and platform operations CLI toolkit |
+| [`iac_modules`](https://github.com/cloud-neutral-infra/iac_modules) | `Terraform Modules` | Unified IaC Terraform module library for multi-cloud (GCP / AWS / Contabo / Bare-Metal) |
+| [`artifacts`](https://github.com/cloud-neutral-infra/artifacts) | `Artifact Registry` | Immutable release artifacts, GHCR container image distribution, and Daily-Build registry |
+| [`Infrastructure-MCP-Server`](https://github.com/cloud-neutral-infra/Infrastructure-MCP-Server) | `AI Agent Control Plane` | Standard Model Context Protocol (MCP) infrastructure server for AI Agent scheduling |
+| [`.github`](https://github.com/cloud-neutral-infra/.github) | `Workflow & Security` | Global reusable CI/CD workflows and OIDC + Vault zero-trust security baseline |
+| [`diagram-generator`](https://github.com/cloud-neutral-infra/diagram-generator) | `Diagrams as Code` | Automated diagram rendering engine for topology and CI/CD delivery pipelines |
+| [`docs`](https://github.com/cloud-neutral-infra/docs) | `Architecture & Manifest` | Architecture whitepapers, delivery manifests (`DELIVERY-MANIFEST.md`), and SOPs |
+| [`observability.svc.plus`](https://github.com/cloud-neutral-infra/observability.svc.plus) | `Telemetry Foundation` | End-to-end full-stack observability (Metrics, Logs, Traces via Grafana / Loki / Vector) |
+| [`postgresql.svc.plus`](https://github.com/cloud-neutral-infra/postgresql.svc.plus) | `Database & Vector` | Production-ready HA PostgreSQL + pgvector vector database for AI workloads |
 
 ---
 
